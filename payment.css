@@ -1,0 +1,295 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.gridlayout{
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.navmain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+.navmain li{
+    list-style-type: none;
+}
+
+.navmain li a{
+    text-decoration: none;
+    color: black;
+}
+.shopmain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: center;
+}
+.shopmain{
+    list-style-type: none;
+}
+.headermain{
+    background-color: #F5F5F5;
+    display: flex;
+    justify-content: center;
+}
+.headermain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10px 20px 10px;
+}
+/* payment */
+
+.paymentmain{
+    background-color: #F5F5F5;
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 50px;
+}
+.success li{
+    list-style: none;
+}
+.success{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 120px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 30px;
+}
+.order img{
+    padding-top: 20px;
+}
+.border{
+    border-top: solid #D9D9D9;
+    border-width: 1.5px;
+}
+.cardsmain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+.card1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+.card2{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+.card3{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+.card4{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+.number1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.number2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+.number2 input{
+    width: 80px;
+}
+.cardnumbermain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 50px;   
+}
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    padding-right: 200px;
+    margin-top: 15px;
+}
+.number3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.number4{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 65px;
+    margin-top: 20px;
+}
+.number4 input{
+    width: 80px;
+}
+.total{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.border2{
+    width: 100%;
+    border-top: solid #000000;
+    border-width: 1.5px ;
+    border-style: dotted;
+
+}
+.totalmain{
+    background-color: #E3E3E3;
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    line-height: 35px;
+    margin-top: 50px;
+}
+.totalcontent2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.confirm a{
+    border: none;
+    text-decoration: none;
+}
+.confirm a button{
+    width: 840px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    font-size: 20px;
+    background-color: #1FD9A1;
+    border: none;
+    color: #F5F5F5;
+    margin-top: 20px;
+}
+.confirm{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+@media screen and (max-width:500px) {
+    .navmain,.shopmain,.headermain,.paymentmain,.success,.cardsmain,.card1,.card2,.card3,.card4,.number1,.number2,.cardnumbermain,.box,.number3,.number4,.total,.totalcontent2,.confirm{
+        display: block;
+    }
+    .paymentmain,.totalmain,.confirm a button {
+        width: 100%;
+    }
+    .totalmain{
+        padding: 0;
+    }
+    .logomain{
+        display: flex;
+        justify-content: center;
+    }
+    .navmain ul{
+    font-size: 5px;
+}
+.headermain{
+    display: flex;
+}
+.navmain{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 7px;
+}
+.headerone img{
+    height: 30px;
+}
+.shopmain{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+.shopmain li a img{
+    height: 10px;
+}
+.success{
+    display: flex;
+    gap: 20px;
+    font-size: 10px;
+}
+.cardsmain{
+    display: flex;
+    gap: 30px;
+}
+.cardsmain img{
+    height: 30px;
+}
+.card1,.card2,.card3,.card4{
+    display: flex;
+}
+.cardnumbermain{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    font-size: 10px;
+}
+.number1,.number2,.number3,.number4{
+    display: flex;
+}
+.number1 input,.number3 input{
+    width: 80px;
+}
+.number2 input{
+    width: 30px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    font-size: 8px;
+    padding-left: 20px;
+}
+
+.total{
+    font-size: 10px;
+    display: flex;
+    padding: 5px;
+}
+.totalcontent2{
+    display: flex;
+    font-size: 10px;
+    padding: 5px;
+}
+.confirm a button{
+    font-size: 10px;
+}
+.number4{
+    display: flex;
+    gap:45px;
+}
+.cardnumber2{
+    margin-left: 20px;
+}
+}

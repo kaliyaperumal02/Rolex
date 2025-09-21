@@ -1,0 +1,342 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.gridlayout{
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    /* background-color: blue; */
+}
+.navmain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+.navmain li{
+    list-style-type: none;
+}
+
+.navmain li a{
+    text-decoration: none;
+    color: black;
+}
+.shopmain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+.shopmain img{
+    /* width: 100%; */
+    height: 20px;
+}
+.shopmain{
+    list-style-type: none;
+}
+.headermain{
+    background-color: #FAE3D8;
+}
+.headercontent1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+/* header content */
+
+.headercontent2{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    line-height: 30px;
+    padding-top: 20px;
+}
+.color{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    font-variant: small-caps;
+}
+.color li{
+    list-style: none;
+    position: relative;
+    top: 80px;
+}
+.content1 p{
+    width: 300px;
+}
+.content1 h3{
+    font-size: 30px;
+    letter-spacing: 1.5px;
+}
+.content2main{
+    display: flex;
+    flex-wrap: wrap;
+    gap:    100px;
+}
+
+
+/* all products */
+
+.modelmain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.model2{
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+}
+
+.product1{
+    border: solid black;
+    border-width: 2px;
+    /* position: relative;
+    top: 200px; */
+    width: 310px;
+    height: 390px;
+}
+.productlogo1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 10px 0px 10px;
+}
+.border1{
+    border-top: solid black;
+    border-width: 2px; 
+    margin-top: 10px;
+}
+.productimg1{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+.border2{
+     border-top: solid black;
+    border-width: 2px; 
+    margin-top: 100px;
+}
+.productname1{
+    margin-top: 10px;
+    margin-left: 10px;
+    line-height: 20px;
+    align-items: center;
+}
+.productmain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.our{
+    margin-top: 50px;
+    margin-left: 220px;
+}
+.productmain2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 100px;
+}
+.productmain3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+/* footer content */
+
+.footermain{
+    background-color: #393939;
+    margin-top: 60px;
+}
+.footercontent1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+    padding-left: 30px;
+    padding-right: 50px;
+    padding-top: 20px;
+    color: #F5F5F5;
+    line-height: 30px;
+    letter-spacing: 1.5px;
+}
+.footerlogo{
+    margin-right: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.mail{
+    width: 150px;
+}
+.mail img{
+    height: 30px;
+    margin-top: 10px;
+}
+.border{
+    border-top: solid #F5F5F5;
+    border-width: 1.5px;
+    margin-top: 10px;
+}
+.cardlogo{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px;
+    color: #F5F5F5;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.cardlogo img{
+    height: 30px;
+}
+
+
+@media screen and (max-width:500px){
+         .navmain,.shopmain,.headercontent1,.headercontent2,.color,.content2main,.modelmain,.model2,.productlogo1,.productimg1,.productmain,.productmain2,.productmain3,.footercontent1,.footerlogo,.cardlogo{
+            display: block;
+         } 
+         .headercontent1{
+            display: flex;
+            font-size: 8px;
+            align-items: center;
+         }
+         .navmain{
+            display: flex;
+            gap: 10px;
+         }
+         .shopmain{
+            display: flex;
+            gap: 10px;
+         }
+         .shopmain li img{
+            height: 10px;
+         }
+         .headerone img{
+            height: 30px;
+         }
+         .headercontent2{
+            font-size: 8px;
+            padding: 0%;
+            margin: 0%;
+         }
+         .content1 h3{
+            font-size: 12px;
+         }
+         .color{
+            display: flex;
+            position: relative;
+            justify-content: center;
+         }
+         .color li{
+            position: static;
+            
+         }
+         .content1{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 20px;
+            line-height: 25px;
+         }
+         .content1 p{
+            text-align: center;
+         }
+         .contentimg img{
+            height: 200px;
+         }
+         .contentimg{
+            display: flex;
+            justify-content: center;
+            padding: 10px 10px;
+         }
+         .content2main{
+            display: flex;
+            justify-content: center;
+         }
+         .modelmain,.model2{
+            display: flex;
+            font-size: 10px;
+            padding-left: 50px;
+            padding-right: 30px;
+         }
+         .productmain,.productimg1,.productmain2,.productmain3{
+            display: flex;
+            justify-content: center;
+         }
+         .productlogo1,.productname1{
+            font-size: 10px;
+         }
+         .productlogo1{
+            display: flex;
+         }
+         .footerlogo img{
+    height: 25px;
+    padding-right: 15px;
+}
+.footerlogo{
+    margin-right: 0px;
+}
+.footercontent1{
+    gap: 10px;
+    display: flex;
+    justify-content: flex-start;
+    justify-content: center;
+    line-height: 10px;
+    padding: 20px 10px 0px 10px;
+}
+.mail{
+    width: 70px;
+    height: auto;
+}
+.mail img{
+    height: 10px;
+}
+.logomain1 img{
+    height: 60px;
+}
+
+.cardlogo{
+    font-size: 5px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+    padding: 10px;
+}
+.cardlogo img{
+    height: 10px;
+}
+.overallmain{
+    width: 100%;
+}
+         .getto,.letus,.consumer,.mail{
+            font-size: 6px;
+         }
+
+
+         
+}
