@@ -1,41 +1,47 @@
-*{
+* {
     margin: 0%;
     padding: 0%;
 }
 
-.gridlayout{
+.gridlayout {
     width: 95%;
     margin-left: auto;
     margin-right: auto;
-    background-color: #F83F2B;
+    /* background-color: #F83F2B; */
 }
-.navmain{
+
+.navmain {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 30px;
 }
-.navmain li{
+
+.navmain li {
     list-style-type: none;
 }
 
-.navmain li a{
+.navmain li a {
     text-decoration: none;
     color: black;
 }
-.shopmain{
+
+.shopmain {
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
     align-items: center;
 }
-.shopmain{
+
+.shopmain {
     list-style-type: none;
 }
-.headermain{
+
+.headermain {
     background-color: #F5F5F5;
 }
-.headermain{
+
+.headermain {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -45,12 +51,13 @@
 
 /* shopmain */
 
-.border{
+.border {
     border-top: solid #D9D9D9;
     border-width: 1.5px;
     margin-top: 10px;
 }
-.title{
+
+.title {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -58,17 +65,20 @@
     padding-left: 40px;
     padding-top: 20px;
 }
-.fistcontent{
+
+.fistcontent {
     display: flex;
     flex-wrap: wrap;
 }
-.quantity{
+
+.quantity {
     display: flex;
     flex-wrap: wrap;
     gap: 100px;
     padding-left: 80px;
 }
-.cartproduct{
+
+.cartproduct {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -78,11 +88,13 @@
     margin-top: 20px;
     padding: 10px;
 }
-.name h4{
+
+.name h4 {
     width: 150px;
     padding-bottom: 5px;
 }
-.shopmain2{
+
+.shopmain2 {
     background-color: #F5F5F5;
     width: 800px;
     margin-top: 50px;
@@ -90,13 +102,16 @@
     padding: 20px 20px 10px 20px;
     /* padding-left: 20px; */
 }
-.name{
+
+.name {
     padding-left: 20px;
 }
-.quantity1{
+
+.quantity1 {
     padding-left: 150px;
 }
-.back{
+
+.back {
     display: flex;
     flex-wrap: wrap;
     gap: 50px;
@@ -104,19 +119,22 @@
     align-items: center;
 
 }
-.back a button{
+
+.back a button {
     border: none;
     border-radius: 15px;
     background-color: #F83F2B;
     padding: 10px;
     color: #D9D9D9;
 }
-.couponborder{
+
+.couponborder {
     border-top: solid #D9D9D9;
     margin: 10px;
     border-width: 1.5px;
 }
-.coupon{
+
+.coupon {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
@@ -126,17 +144,20 @@
     border-radius: 15px;
     padding-bottom: 10px;
 }
-.couponmain{
+
+.couponmain {
     display: flex;
     flex-wrap: wrap;
 }
-.coupon input{
+
+.coupon input {
     width: 300px;
     margin-left: auto;
     margin-right: auto;
     padding: 5px;
 }
-.coupon a button{
+
+.coupon a button {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -145,20 +166,22 @@
     margin-right: auto;
     padding: 5px;
     border-color: #5793ED;
-    
+
 }
-.coupon a{
+
+.coupon a {
     text-decoration: none;
     padding-top: 20px;
 }
-.coupon h4{
+
+.coupon h4 {
     padding-left: 10px;
     padding-top: 10px;
 }
 
 /* order summary */
 
-.ordermain{
+.ordermain {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
@@ -168,16 +191,19 @@
     border-radius: 15px;
     padding-bottom: 10px;
 }
-.pricecontent{
+
+.pricecontent {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     line-height: 25px;
 }
-.order{
+
+.order {
     margin: 20px;
 }
-.cardmain{
+
+.cardmain {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
@@ -188,7 +214,8 @@
     padding: 20px;
 
 }
-.card a button{
+
+.card a button {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -199,134 +226,179 @@
     border-color: #5793ED;
     margin-top: 15px;
 }
-.card a{
+
+.card a {
     text-decoration: none;
 }
-.card img{
+
+.card img {
     display: flex;
     flex-wrap: wrap;
     /* margin-left: auto; */
     /* margin-right: auto; */
     padding-top: 10px;
 }
-.shopingcartmain{
+
+.shopingcartmain {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
 }
 
 @media screen and (max-width:500px) {
-    .navmain,.shopmain,.headermain,.fistcontent,.quantity,.cartproduct,.back,.coupon,.couponmain,.coupon a button,.ordermain,.pricecontent,.cardmain,.card a button,.card img,.shopingcartmain,.quantity1{
+
+    .navmain,
+    .shopmain,
+    .headermain,
+    .fistcontent,
+    .quantity,
+    .cartproduct,
+    .back,
+    .coupon,
+    .couponmain,
+    .coupon a button,
+    .ordermain,
+    .pricecontent,
+    .cardmain,
+    .card a button,
+    .card img,
+    .shopingcartmain,
+    .quantity1 {
         display: block;
     }
-    .shopmain2{
+
+    .shopmain2 {
         width: 100%;
     }
+
     /* .title, .quantity1{
         padding-left: 10px;
     } */
-    .title{
+    .title {
         font-size: 8px;
         width: 100%;
         padding-left: 20px;
         justify-content: unset;
         gap: 30px;
     }
-    
-    
-    .quantity1{
+
+
+    .quantity1 {
         padding-left: 150px;
-        
+
     }
-    .shopmain2{
+
+    .shopmain2 {
         padding: 0px;
         width: 100%;
     }
-    .cartproduct{
+
+    .cartproduct {
         padding: 0px;
     }
-    .logomain{
+
+    .logomain {
         display: flex;
         justify-content: center;
     }
-    .navmain ul{
-    font-size: 5px;
-}
-.headermain{
-    display: flex;
-}
-.navmain{
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    font-size: 7px;
-}
-.headerone img{
-    height: 30px;
-}
-.shopmain{
-    display: flex;
-    justify-content: space-between;
-    gap: 5px;
-}
-.shopmain li a img{
-    height: 10px;
-}
-.shopmain2 h3{
-    padding: 15px;
-    font-size: 10px;
-}
-.cartproduct,.fistcontent{
-    display: flex;
-    font-size: 8px;
-}
-.fistcontent img{
-    height: 50px;
-    padding: 5px;
-}
-.name{
-    padding-left: 10px;
-    width: 130px;
-}
-.quantity img{
-    height: 10px;
-}
-.quantity{
-    display: flex;
-    gap: 10px;
-    padding-left: 0px;
-    padding-right: 10px;
-}
-.back{
-    display: flex;
-    font-size: 8px;
-    padding-left: 15px;
-    padding-bottom: 10px;
-    align-items: center;
-}
-.back a button{
-    font-size: 8px;
-}
-.couponmain{
-    display: flex;
-    justify-content: center;
-}
-.coupon input{
-    display: flex;
-    margin-bottom: 10px;
-}
-.ordermain{
-    display: flex;
-    justify-content: center;
-}
-.pricecontent{
-    display: flex;
-    line-height: 30px;
-}
-.threedivision{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
+
+    .navmain ul {
+        font-size: 5px;
+    }
+
+    .headermain {
+        display: flex;
+    }
+
+    .navmain {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 7px;
+    }
+
+    .headerone img {
+        height: 30px;
+    }
+
+    .shopmain {
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .shopmain li a img {
+        height: 10px;
+    }
+
+    .shopmain2 h3 {
+        padding: 15px;
+        font-size: 10px;
+    }
+
+    .cartproduct,
+    .fistcontent {
+        display: flex;
+        font-size: 8px;
+    }
+
+    .fistcontent img {
+        height: 50px;
+        padding: 5px;
+    }
+
+    .name {
+        padding-left: 10px;
+        width: 130px;
+    }
+
+    .quantity img {
+        height: 10px;
+    }
+
+    .quantity {
+        display: flex;
+        gap: 10px;
+        padding-left: 0px;
+        padding-right: 10px;
+    }
+
+    .back {
+        display: flex;
+        font-size: 8px;
+        padding-left: 15px;
+        padding-bottom: 10px;
+        align-items: center;
+    }
+
+    .back a button {
+        font-size: 8px;
+    }
+
+    .couponmain {
+        display: flex;
+        justify-content: center;
+    }
+
+    .coupon input {
+        display: flex;
+        margin-bottom: 10px;
+    }
+
+    .ordermain {
+        display: flex;
+        justify-content: center;
+    }
+
+    .pricecontent {
+        display: flex;
+        line-height: 30px;
+    }
+
+    .threedivision {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
 
 }
